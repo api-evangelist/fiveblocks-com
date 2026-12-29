@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Five Blocks AIQ is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://fiveblocks.com/
+Five Blocks AIQ is a digital reputation management firm that provides AI‑driven research, monitoring, and remediation services for brands and individuals. Their platform offers services such as digital reputation audits, crisis management, entity optimization, Wikipedia strategy, and AI‑powered data insights. By combining technology, data‑driven intelligence, and expert methodology, Five Blocks helps clients understand and influence how they are portrayed online across search engines, social media, and AI systems.
+
+**Areas:** Company · Reputation · AI · Digital-Management · Services
+
+## Five Blocks AIQ on APIs.io
+
+Everything profiled for Five Blocks AIQ is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fiveblocks-com/](https://apis.io/providers/fiveblocks-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Content API](https://apis.io/apis/fiveblocks-com/content-api/) — Read-only access to published Five Blocks content such as services, research, Knowledge Center answers and blog posts.
+- [Five Blocks Content API API](https://apis.io/apis/fiveblocks-com/five-blocks-content-api-api/) — Read-only access to the published content on fiveblocks.com: services, research, Knowledge Center answers and blog posts. No key is needed. Client data in…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [Page](https://apis.io/schemas/fiveblocks-com/fiveblocks-com-page/)
+- [SearchRequest](https://apis.io/schemas/fiveblocks-com/fiveblocks-com-search-request/)
+- [SearchResponse](https://apis.io/schemas/fiveblocks-com/fiveblocks-com-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fiveblocks Com Context](https://apis.io/jsonld/fiveblocks-com/fiveblocks-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Five Blocks AIQ API Rules](https://apis.io/rules/fiveblocks-com/fiveblocks-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Five Blocks AIQ Authentication](https://apis.io/security/fiveblocks-com/fiveblocks-com-authentication/)
+- [Five Blocks AIQ Domain Security](https://apis.io/security/fiveblocks-com/fiveblocks-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Five Blocks AIQ Plans Pricing](https://apis.io/plans/fiveblocks-com/fiveblocks-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://fiveblocks.com/)
+- [Documentation](https://dev.fiveblocks.com/)
+- [Getting started](https://www.fiveblocks.com/)
+- [API reference](https://www.fiveblocks.com/openapi.json)
+- [Pricing](https://www.fiveblocks.com/pricing.md)
+- [Support](https://www.fiveblocks.com/contact/)
+- [Blog](https://www.fiveblocks.com/blog/)
+- [Terms of service](https://www.fiveblocks.com/terms-of-use/)
+- [Privacy policy](https://www.fiveblocks.com/privacy-policy/)
+- [GitHub](https://github.com/Fiveblocks)
+
+## API Evangelist rating
+
+**Kin Score 55.8** — strong · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 64.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 55.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 45.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | partial |
+
+**Regulatory alignment 19.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fiveblocks-com/](https://apis.io/providers/fiveblocks-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Five Blocks AIQ: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fiveblocks-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
